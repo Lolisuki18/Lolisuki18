@@ -22,3 +22,4 @@ jobs:
           BRANCH_NAME: "main"
           UTC_OFFSET: 7
           THEME: "tokyonight"
+          NAME: "Lê Nguyễn An Ninh"
