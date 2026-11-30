@@ -10,16 +10,12 @@
   </a>
 </p>
 
----
-
 <h2 align="center">👋 About Me</h2>
 
 🚀 **Open to work:** Fullstack Developer (.NET / React / Next.js)<br/>
 💻 I build web apps end to end, from the database and APIs to the UI<br/>
 ⚙️ Backend with **C# / .NET**, frontend with **React / Next.js / TypeScript**<br/>
 🔭 Currently building my own ecosystem of deployed projects, starting with my portfolio
-
----
 
 <h2 align="center">⭐ Featured Repositories</h2>
 
@@ -34,21 +30,18 @@
 
 </div>
 
----
 <h2 align="center">🚀 Live Projects</h2>
 
 <div align="center">
 
 | Project | Description | Tech | Live Demo |
-| :-- | :-- | :-- |
+| :-- | :-- | :-- | :-- |
 | **Ninh Lê** (Portfolio) | Personal CV and portfolio | Next.js | [ninhhub.id.vn](https://ninhhub.id.vn) |
 | **Góc của Ninh Lê** | Personal blog on tech, knowledge and reflections | Next.js | [corner.ninhhub.id.vn](https://corner.ninhhub.id.vn) |
 | **Verdbench** | 40+ free developer tools that run 100% in the browser: JSON formatter, JWT decoder, Regex tester, cURL converter... | Next.js | [verdbench.ninhhub.id.vn](https://verdbench.ninhhub.id.vn) |
 | **Picsmith** | Free image & PDF toolkit in the browser: compress images, AI background removal, PDF signing, QR codes... No uploads | Next.js | [image.ninhhub.id.vn](https://image.ninhhub.id.vn) |
 
 </div>
-
----
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
@@ -86,15 +79,11 @@
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
 </p>
 
----
-
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
   <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="700" alt="Profile details" />
 </p>
-
----
 
 <h2 align="center">🐍 Contribution Snake</h2>
 
@@ -105,8 +94,6 @@
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/Lolisuki18/Lolisuki18/output/github-snake.svg" />
   </picture>
 </p>
-
----
 
 <h2 align="center">🤝 Let's Connect</h2>
 
