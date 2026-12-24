@@ -17,19 +17,6 @@
 ⚙️ Backend with **C# / .NET**, frontend with **React / Next.js / TypeScript**<br/>
 🔭 Currently building my own ecosystem of deployed projects, starting with my portfolio
 
-<h2 align="center">⭐ Featured Repositories</h2>
-
-<div align="center">
-
-| Repository | Description | Tech |
-| :-- | :-- | :-- |
-| [**education-platform-be**](https://github.com/Lolisuki18/education-platform-be) | Backend API for an online education platform | .NET 9, Clean Architecture, CQRS, PostgreSQL, Docker |
-| [**study-desk**](https://github.com/Lolisuki18/study-desk) | Personal study platform: flashcards, adaptive quizzes, spaced repetition, offline learning | React, TypeScript, IndexedDB, PWA |
-| [**VNEcon-Explorer**](https://github.com/Lolisuki18/VNEcon-Explorer) | AI-powered educational platform: scrollytelling, Vietnam economic data visualization, academic chatbot. [Live Demo](https://vnecon-explorer.vercel.app) | React, TypeScript, Recharts, Gemini AI |
-| [**ai-workflow-suite**](https://github.com/Lolisuki18/ai-workflow-suite) | Orchestrator and installer for 44 Agent Skills covering dev, pull request, QA and docs workflows | Python, Agent Skills |
-
-</div>
-
 <h2 align="center">🚀 Live Projects</h2>
 
 <div align="center">
