@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Lê Nguyễn An Ninh 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Fullstack+Developer;C%23+%2F+.NET+%2B+React+%2F+Next.js;Shipping+4+live+projects;Open+to+work%3A+Fullstack" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Web+Developer;C%23+%2F+.NET+%2B+React+%2F+Next.js;Shipping+4+live+projects;Open+to+work" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 <h2 align="center">👋 About Me</h2>
 
-🚀 **Open to work:** Fullstack Developer (.NET / React / Next.js)<br/>
+🚀 **Open to work:** Web Developer (.NET / React / Next.js)<br/>
 💻 I build web apps end to end, from the database and APIs to the UI<br/>
 ⚙️ Backend with **C# / .NET**, frontend with **React / Next.js / TypeScript**<br/>
 🔭 Currently building my own ecosystem of deployed projects, starting with my portfolio
