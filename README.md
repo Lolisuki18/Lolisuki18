@@ -12,7 +12,7 @@
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-<h2 align="center">🌙 About Me</h2>
+<h3 align="center">🌙 About Me</h3>
 
 <p align="center">
   <img src="./assets/status.svg" width="100%" alt="NAME: Lê Nguyễn An Ninh. CLASS: Software Engineer. SKILLS: C# / .NET · React · Next.js · TypeScript. ABILITY: Builds web apps end to end: database, API, UI. QUEST: Building my own ecosystem of deployed projects. STATUS: Open to work" />
@@ -20,7 +20,7 @@
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-<h2 align="center">🚀 Live Projects</h2>
+<h3 align="center">🚀 Live Projects</h3>
 
 <table>
   <tr>
@@ -51,7 +51,7 @@
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-<h2 align="center">⚔️ Tech Stack</h2>
+<h3 align="center">⚔️ Tech Stack</h3>
 
 <p align="center">
   <b>Languages</b><br/><br/>
@@ -70,7 +70,7 @@
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-<h2 align="center">📊 GitHub Stats (⌐■_■)</h2>
+<h3 align="center">📊 GitHub Stats (⌐■_■)</h3>
 
 <p align="center">
   <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Stats" />
@@ -79,7 +79,7 @@
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-<h2 align="center">🐍 Contribution Snake</h2>
+<h3 align="center">🐍 Contribution Snake</h3>
 
 <p align="center">
   <picture>
