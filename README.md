@@ -18,7 +18,7 @@
   <img src="./assets/status.svg" width="100%" alt="NAME: Lê Nguyễn An Ninh. CLASS: Software Engineer. SKILLS: C# / .NET · React · Next.js · TypeScript. ABILITY: Builds web apps end to end: database, API, UI. QUEST: Building my own ecosystem of deployed projects. STATUS: Open to work" />
 </p>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./assets/divider-wink.svg" width="100%" alt="" /></p>
 
 <h3 align="center">🚀 Live Projects</h3>
 
@@ -29,7 +29,7 @@
   <a href="https://image.ninhhub.id.vn"><img src="./assets/quest-picsmith.svg" width="49%" alt="Picsmith: Free image &amp; PDF toolkit in the browser: compress images, AI background removal, PDF signing, QR codes... No uploads (Next.js, image.ninhhub.id.vn)" /></a>
 </p>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./assets/divider-wow.svg" width="100%" alt="" /></p>
 
 <h3 align="center">⚔️ Tech Stack</h3>
 
@@ -48,7 +48,7 @@
   <img src="https://skillicons.dev/icons?i=postgres,docker,postman,git,github,githubactions" alt="PostgreSQL, Docker, Postman, Git, GitHub, GitHub Actions" />
 </p>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./assets/divider-cool.svg" width="100%" alt="" /></p>
 
 <h3 align="center">📊 GitHub Stats (⌐■_■)</h3>
 
@@ -57,7 +57,7 @@
   <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most committed languages" />
 </p>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./assets/divider-sleep.svg" width="100%" alt="" /></p>
 
 <h3 align="center">🐍 Contribution Snake</h3>
 
