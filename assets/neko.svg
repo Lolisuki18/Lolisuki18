@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 180" width="840" height="180">
+<style>
+.p{animation:twinkle 3s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.2}}
+.cat{animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}
+.eye{animation:blink 4s infinite;transform-origin:0 98px}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+text{font-family:'Segoe UI',sans-serif;font-weight:700}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="840" height="180" rx="24" fill="#1A1B27"/>
+<g transform="translate(30 25) scale(0.4)"><g class="p" style="animation-delay:-0s"><path d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10Z" fill="#E0E7FF"/></g></g><g transform="translate(55 110) scale(0.6000000000000001)"><g class="p" style="animation-delay:-0.6s"><path d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10Z" fill="#E0E7FF"/></g></g><g transform="translate(265 40) scale(0.8)"><g class="p" style="animation-delay:-1.2s"><path d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10Z" fill="#E0E7FF"/></g></g><g transform="translate(290 135) scale(0.4)"><g class="p" style="animation-delay:-1.7999999999999998s"><path d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10Z" fill="#E0E7FF"/></g></g><g transform="translate(325 80) scale(0.6000000000000001)"><g class="p" style="animation-delay:-2.4s"><path d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10Z" fill="#E0E7FF"/></g></g><g transform="translate(370 30) scale(0.8)"><g class="p" style="animation-delay:-0s"><path d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10Z" fill="#E0E7FF"/></g></g><g transform="translate(450 155) scale(0.4)"><g class="p" style="animation-delay:-0.5999999999999996s"><path d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10Z" fill="#E0E7FF"/></g></g><g transform="translate(520 25) scale(0.6000000000000001)"><g class="p" style="animation-delay:-1.2000000000000002s"><path d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10Z" fill="#E0E7FF"/></g></g><g transform="translate(610 158) scale(0.8)"><g class="p" style="animation-delay:-1.7999999999999998s"><path d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10Z" fill="#E0E7FF"/></g></g><g transform="translate(680 30) scale(0.4)"><g class="p" style="animation-delay:-2.3999999999999995s"><path d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10Z" fill="#E0E7FF"/></g></g><g transform="translate(725 95) scale(0.6000000000000001)"><g class="p" style="animation-delay:-0s"><path d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10Z" fill="#E0E7FF"/></g></g><g transform="translate(735 150) scale(0.8)"><g class="p" style="animation-delay:-0.5999999999999996s"><path d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10Z" fill="#E0E7FF"/></g></g><g transform="translate(780 120) scale(0.4)"><g class="p" style="animation-delay:-1.1999999999999993s"><path d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10Z" fill="#E0E7FF"/></g></g><g transform="translate(815 85) scale(0.6000000000000001)"><g class="p" style="animation-delay:-1.7999999999999998s"><path d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10Z" fill="#E0E7FF"/></g></g><g transform="translate(250 95) scale(0.8)"><g class="p" style="animation-delay:-2.4000000000000004s"><path d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10Z" fill="#E0E7FF"/></g></g><g transform="translate(575 150) scale(0.4)"><g class="p" style="animation-delay:-0s"><path d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10Z" fill="#E0E7FF"/></g></g><path d="M790 28a22 22 0 1 0 18 34a18 18 0 1 1-18-34Z" fill="#FFE9A8"/>
+<g class="cat">
+  <path d="M95 80L100 30L140 58ZM225 80L220 30L180 58Z" fill="#414868"/>
+  <path d="M105 65L107 44L126 58ZM215 65L213 44L194 58Z" fill="#7AA2F7"/>
+  <ellipse cx="160" cy="105" rx="72" ry="55" fill="#414868"/>
+  <g class="eye" fill="#7DF9FF"><ellipse cx="132" cy="98" rx="9" ry="12"/><ellipse cx="188" cy="98" rx="9" ry="12"/></g>
+  <g class="eye" fill="#1A1B27"><ellipse cx="132" cy="98" rx="3" ry="9"/><ellipse cx="188" cy="98" rx="3" ry="9"/></g>
+    <path d="M148 116q6 9 12 0q6 9 12 0" fill="none" stroke="#C0CAF5" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#414868" stroke="#7AA2F7" stroke-width="2"><ellipse cx="125" cy="158" rx="17" ry="12"/><ellipse cx="195" cy="158" rx="17" ry="12"/></g>
+</g>
+<text x="520" y="85" text-anchor="middle" font-size="34" fill="#7AA2F7">Welcome! (⌐■_■)</text>
+<text x="520" y="125" text-anchor="middle" font-size="20" fill="#C0CAF5">to my little corner of code</text>
+</svg>
