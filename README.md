@@ -22,32 +22,12 @@
 
 <h3 align="center">🚀 Live Projects</h3>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Ninh Lê (Portfolio)</h3>
-      <p align="center">Personal CV and portfolio</p>
-      <p align="center"><code>Next.js</code> · <a href="https://ninhhub.id.vn"><b>ninhhub.id.vn</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Góc của Ninh Lê</h3>
-      <p align="center">Personal blog on tech, knowledge and reflections</p>
-      <p align="center"><code>Next.js</code> · <a href="https://corner.ninhhub.id.vn"><b>corner.ninhhub.id.vn</b></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Verdbench</h3>
-      <p align="center">40+ free developer tools that run 100% in the browser: JSON formatter, JWT decoder, Regex tester, cURL converter...</p>
-      <p align="center"><code>Next.js</code> · <a href="https://verdbench.ninhhub.id.vn"><b>verdbench.ninhhub.id.vn</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Picsmith</h3>
-      <p align="center">Free image & PDF toolkit in the browser: compress images, AI background removal, PDF signing, QR codes... No uploads</p>
-      <p align="center"><code>Next.js</code> · <a href="https://image.ninhhub.id.vn"><b>image.ninhhub.id.vn</b></a></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://ninhhub.id.vn"><img src="./assets/quest-portfolio.svg" width="49%" alt="Ninh Lê (Portfolio): Personal CV and portfolio (Next.js, ninhhub.id.vn)" /></a>
+  <a href="https://corner.ninhhub.id.vn"><img src="./assets/quest-corner.svg" width="49%" alt="Góc của Ninh Lê: Personal blog on tech, knowledge and reflections (Next.js, corner.ninhhub.id.vn)" /></a>
+  <a href="https://verdbench.ninhhub.id.vn"><img src="./assets/quest-verdbench.svg" width="49%" alt="Verdbench: 40+ free developer tools that run 100% in the browser: JSON formatter, JWT decoder, Regex tester, cURL converter... (Next.js, verdbench.ninhhub.id.vn)" /></a>
+  <a href="https://image.ninhhub.id.vn"><img src="./assets/quest-picsmith.svg" width="49%" alt="Picsmith: Free image &amp; PDF toolkit in the browser: compress images, AI background removal, PDF signing, QR codes... No uploads (Next.js, image.ninhhub.id.vn)" /></a>
+</p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
